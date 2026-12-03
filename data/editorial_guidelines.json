@@ -33,5 +33,33 @@
     "Um dado que reforça este ponto: [número ou estatística real que conheça]. Sem isso, fica difícil convencer quem decide orçamento em [tema].",
     "O que mais me marcou aqui foi [frase ou ideia específica do post]. Isso mudou a forma como penso [algo concreto na sua prática].",
     "Pergunta genuína: como é que lidam com [situação difícil relacionada com o tema] quando [restrição real, ex.: equipa pequena / prazo apertado]?"
-  ]
+  ],
+  "anti_repetition": {
+    "adopted_at": "2026-12-03",
+    "source": "editorial/planejamento/2026-12-03_revisao-central-conteudo.md (seção 5)",
+    "owner": "Carlos",
+    "check_before_proposing": [
+      "Tabela da seção 1 da revisão central de 03/12 (temas já publicados)",
+      "Histórico de enviados do Buffer"
+    ],
+    "rules": [
+      "Mesmo tema: no máximo uma peça por semana em cada rede.",
+      "Mesmo ângulo: não volta em menos de 90 dias. A replicação da mesma peça em outras redes no mesmo dia não conta."
+    ],
+    "saturated_themes_2026_12": [
+      "PMO, status report e board",
+      "Projeto em crise e recuperação",
+      "KPIs, dashboards e indicadores",
+      "Agentes de IA com dono",
+      "Dados (governança, Databricks, Lakehouse, ADF)",
+      "DevOps, deploy e incidentes"
+    ],
+    "priority_new_themes": [
+      "Cyber (ângulos fora de identidade, PAM, SOC e Zero Trust)",
+      "Habilidades emocionais do gestor de tecnologia e do gerente de projetos",
+      "Comportamento de alunos em gerenciamento de projetos (só com observações reais do Carlos)"
+    ]
+  },
+  "updated_at": "2026-12-03T15:59:12Z",
+  "revision": 1
 }
